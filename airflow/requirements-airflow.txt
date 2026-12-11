@@ -1,0 +1,7 @@
+# Extra packages the pipeline tasks need inside the Airflow containers.
+# (Airflow already ships SQLAlchemy, psycopg2, requests and pandas; we pin compatible extras.)
+pyarrow>=14
+openpyxl>=3.1
+scipy>=1.11
+matplotlib>=3.8
+python-dotenv>=1.0

@@ -1,0 +1,60 @@
+table,field name,code/format,label
+Collision,collision_severity,1,Fatal
+Collision,collision_severity,2,Serious
+Collision,collision_severity,3,Slight
+Collision,police_force,1,Metropolitan Police
+Collision,police_force,6,Greater Manchester
+Collision,police_force,13,West Yorkshire
+Collision,police_force,20,West Midlands
+Collision,day_of_week,1,Sunday
+Collision,day_of_week,2,Monday
+Collision,day_of_week,3,Tuesday
+Collision,day_of_week,4,Wednesday
+Collision,day_of_week,5,Thursday
+Collision,day_of_week,6,Friday
+Collision,day_of_week,7,Saturday
+Collision,first_road_class,3,A
+Collision,first_road_class,4,B
+Collision,road_type,3,Dual carriageway
+Collision,road_type,6,Single carriageway
+Collision,road_type,-1,Data missing or out of range
+Collision,junction_detail,0,Not at junction or within 20 metres
+Collision,junction_detail,3,T or staggered junction
+Collision,junction_detail,-1,Data missing or out of range
+Collision,light_conditions,1,Daylight
+Collision,light_conditions,4,Darkness - lights lit
+Collision,light_conditions,6,Darkness - no lighting
+Collision,light_conditions,7,Darkness - lighting unknown
+Collision,light_conditions,-1,Data missing or out of range
+Collision,weather_conditions,1,Fine no high winds
+Collision,weather_conditions,2,Raining no high winds
+Collision,weather_conditions,7,Fog or mist
+Collision,weather_conditions,9,Unknown
+Collision,weather_conditions,-1,Data missing or out of range
+Collision,road_surface_conditions,1,Dry
+Collision,road_surface_conditions,2,Wet or damp
+Collision,road_surface_conditions,-1,Data missing or out of range
+Collision,urban_or_rural_area,1,Urban
+Collision,urban_or_rural_area,2,Rural
+Collision,urban_or_rural_area,-1,Data missing or out of range
+Vehicle,vehicle_type,1,Pedal cycle
+Vehicle,vehicle_type,9,Car
+Vehicle,vehicle_type,11,Bus or coach
+Vehicle,sex_of_driver,1,Male
+Vehicle,sex_of_driver,2,Female
+Vehicle,age_band_of_driver,4,16 - 20
+Vehicle,age_band_of_driver,5,21 - 25
+Vehicle,age_band_of_driver,6,26 - 35
+Vehicle,age_band_of_driver,7,36 - 45
+Vehicle,age_band_of_driver,8,46 - 55
+Vehicle,age_band_of_driver,-1,Data missing or out of range
+Casualty,casualty_class,1,Driver or rider
+Casualty,casualty_class,2,Passenger
+Casualty,casualty_class,3,Pedestrian
+Casualty,sex_of_casualty,1,Male
+Casualty,sex_of_casualty,2,Female
+Casualty,casualty_severity,1,Fatal
+Casualty,casualty_severity,2,Serious
+Casualty,casualty_severity,3,Slight
+Casualty,casualty_type,0,Pedestrian
+Casualty,casualty_type,9,Car occupant

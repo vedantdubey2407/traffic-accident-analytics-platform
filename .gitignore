@@ -1,0 +1,27 @@
+# Secrets
+.env
+
+# Data (never commit raw data, caches or rejected records)
+data/raw/*
+data/cache/*
+data/rejected/*
+data/interim/*
+!data/**/.gitkeep
+
+# Airflow runtime files
+airflow/logs/*
+!airflow/logs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
