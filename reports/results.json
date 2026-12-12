@@ -1,0 +1,1146 @@
+{
+  "generated_at": "2026-12-12T12:05:44+00:00",
+  "min_group_n": 2000,
+  "raw_counts": {
+    "collisions": 513801,
+    "vehicles": 937265,
+    "casualties": 652821,
+    "total": 2103887
+  },
+  "years": [
+    2021,
+    2025
+  ],
+  "mart_counts": {
+    "fact_collisions": 513748,
+    "fact_vehicles": 937164,
+    "fact_casualties": 652763
+  },
+  "data_quality": {
+    "run_id": "20261212T095859Z",
+    "rules": 15,
+    "total_checks": 9956951,
+    "passed_checks": 9956845,
+    "failed_checks": 106,
+    "overall_pass_rate": 0.9999893541707697,
+    "records_in": {
+      "collisions": 513801,
+      "vehicles": 937265,
+      "casualties": 652821
+    },
+    "records_valid": {
+      "collisions": 513748,
+      "vehicles": 937265,
+      "casualties": 652821
+    },
+    "geo_invalid_isolated": 53
+  },
+  "weather_fetch": {
+    "grid_deg": 0.5,
+    "grid_cells": 3,
+    "api_calls": 3,
+    "cache_hits": 0,
+    "weather_rows": 131472,
+    "variables_returned": [
+      "precipitation",
+      "rain",
+      "snowfall",
+      "temperature_2m",
+      "visibility",
+      "weather_code",
+      "wind_speed_10m"
+    ]
+  },
+  "overall": {
+    "n_collisions": 513748,
+    "n_fatal": 7552,
+    "n_ksi": 124349,
+    "fatal_rate": 0.014699813916550527,
+    "ksi_rate": 0.24204279140746046,
+    "n_casualties": 652763,
+    "n_vehicles": 937164,
+    "n_weather_matched": 504142,
+    "weather_match_rate": 0.9813021169912097
+  },
+  "groups": {
+    "hour": [
+      {
+        "hour": 0,
+        "hour_label": "00:00",
+        "time_band": "1 Late night (00-05)",
+        "n_collisions": 8109,
+        "n_fatal": 263,
+        "n_ksi": 2508,
+        "fatal_rate": 0.032433099025773834,
+        "ksi_rate": 0.30928597854236034,
+        "enough_data": true
+      },
+      {
+        "hour": 1,
+        "hour_label": "01:00",
+        "time_band": "1 Late night (00-05)",
+        "n_collisions": 5610,
+        "n_fatal": 181,
+        "n_ksi": 1691,
+        "fatal_rate": 0.032263814616755794,
+        "ksi_rate": 0.30142602495543674,
+        "enough_data": true
+      },
+      {
+        "hour": 2,
+        "hour_label": "02:00",
+        "time_band": "1 Late night (00-05)",
+        "n_collisions": 4106,
+        "n_fatal": 147,
+        "n_ksi": 1267,
+        "fatal_rate": 0.035801266439357035,
+        "ksi_rate": 0.30857282026302973,
+        "enough_data": true
+      },
+      {
+        "hour": 3,
+        "hour_label": "03:00",
+        "time_band": "1 Late night (00-05)",
+        "n_collisions": 3424,
+        "n_fatal": 129,
+        "n_ksi": 1053,
+        "fatal_rate": 0.037675233644859814,
+        "ksi_rate": 0.307535046728972,
+        "enough_data": true
+      },
+      {
+        "hour": 4,
+        "hour_label": "04:00",
+        "time_band": "1 Late night (00-05)",
+        "n_collisions": 3138,
+        "n_fatal": 129,
+        "n_ksi": 964,
+        "fatal_rate": 0.04110898661567878,
+        "ksi_rate": 0.30720203951561503,
+        "enough_data": true
+      },
+      {
+        "hour": 5,
+        "hour_label": "05:00",
+        "time_band": "2 Early morning (05-07)",
+        "n_collisions": 4798,
+        "n_fatal": 167,
+        "n_ksi": 1415,
+        "fatal_rate": 0.03480616923718216,
+        "ksi_rate": 0.29491454772822007,
+        "enough_data": true
+      },
+      {
+        "hour": 6,
+        "hour_label": "06:00",
+        "time_band": "2 Early morning (05-07)",
+        "n_collisions": 9561,
+        "n_fatal": 190,
+        "n_ksi": 2525,
+        "fatal_rate": 0.019872398284698254,
+        "ksi_rate": 0.26409371404664783,
+        "enough_data": true
+      },
+      {
+        "hour": 7,
+        "hour_label": "07:00",
+        "time_band": "3 Morning peak (07-10)",
+        "n_collisions": 20610,
+        "n_fatal": 240,
+        "n_ksi": 4794,
+        "fatal_rate": 0.011644832605531296,
+        "ksi_rate": 0.23260553129548764,
+        "enough_data": true
+      },
+      {
+        "hour": 8,
+        "hour_label": "08:00",
+        "time_band": "3 Morning peak (07-10)",
+        "n_collisions": 32854,
+        "n_fatal": 260,
+        "n_ksi": 6376,
+        "fatal_rate": 0.007913800450477872,
+        "ksi_rate": 0.19407073720094967,
+        "enough_data": true
+      },
+      {
+        "hour": 9,
+        "hour_label": "09:00",
+        "time_band": "3 Morning peak (07-10)",
+        "n_collisions": 22521,
+        "n_fatal": 273,
+        "n_ksi": 4905,
+        "fatal_rate": 0.01212201944851472,
+        "ksi_rate": 0.21779672305847875,
+        "enough_data": true
+      },
+      {
+        "hour": 10,
+        "hour_label": "10:00",
+        "time_band": "4 Daytime (10-16)",
+        "n_collisions": 22556,
+        "n_fatal": 310,
+        "n_ksi": 5371,
+        "fatal_rate": 0.01374357155524029,
+        "ksi_rate": 0.23811846071998582,
+        "enough_data": true
+      },
+      {
+        "hour": 11,
+        "hour_label": "11:00",
+        "time_band": "4 Daytime (10-16)",
+        "n_collisions": 26023,
+        "n_fatal": 374,
+        "n_ksi": 6156,
+        "fatal_rate": 0.014371901779195327,
+        "ksi_rate": 0.23655996618376052,
+        "enough_data": true
+      },
+      {
+        "hour": 12,
+        "hour_label": "12:00",
+        "time_band": "4 Daytime (10-16)",
+        "n_collisions": 29670,
+        "n_fatal": 402,
+        "n_ksi": 7148,
+        "fatal_rate": 0.013549039433771486,
+        "ksi_rate": 0.24091675092686216,
+        "enough_data": true
+      },
+      {
+        "hour": 13,
+        "hour_label": "13:00",
+        "time_band": "4 Daytime (10-16)",
+        "n_collisions": 30816,
+        "n_fatal": 394,
+        "n_ksi": 7266,
+        "fatal_rate": 0.012785565939771548,
+        "ksi_rate": 0.23578660436137072,
+        "enough_data": true
+      },
+      {
+        "hour": 14,
+        "hour_label": "14:00",
+        "time_band": "4 Daytime (10-16)",
+        "n_collisions": 32950,
+        "n_fatal": 458,
+        "n_ksi": 7912,
+        "fatal_rate": 0.013899848254931714,
+        "ksi_rate": 0.24012139605462823,
+        "enough_data": true
+      },
+      {
+        "hour": 15,
+        "hour_label": "15:00",
+        "time_band": "4 Daytime (10-16)",
+        "n_collisions": 42205,
+        "n_fatal": 459,
+        "n_ksi": 9818,
+        "fatal_rate": 0.010875488686174623,
+        "ksi_rate": 0.23262646605852388,
+        "enough_data": true
+      },
+      {
+        "hour": 16,
+        "hour_label": "16:00",
+        "time_band": "5 Evening peak (16-19)",
+        "n_collisions": 42895,
+        "n_fatal": 475,
+        "n_ksi": 10118,
+        "fatal_rate": 0.011073551696001865,
+        "ksi_rate": 0.23587830749504604,
+        "enough_data": true
+      },
+      {
+        "hour": 17,
+        "hour_label": "17:00",
+        "time_band": "5 Evening peak (16-19)",
+        "n_collisions": 44786,
+        "n_fatal": 480,
+        "n_ksi": 10361,
+        "fatal_rate": 0.01071763497521547,
+        "ksi_rate": 0.23134461662126557,
+        "enough_data": true
+      },
+      {
+        "hour": 18,
+        "hour_label": "18:00",
+        "time_band": "5 Evening peak (16-19)",
+        "n_collisions": 35932,
+        "n_fatal": 415,
+        "n_ksi": 8489,
+        "fatal_rate": 0.01154959367694534,
+        "ksi_rate": 0.2362518089725036,
+        "enough_data": true
+      },
+      {
+        "hour": 19,
+        "hour_label": "19:00",
+        "time_band": "6 Evening (19-24)",
+        "n_collisions": 27842,
+        "n_fatal": 404,
+        "n_ksi": 6795,
+        "fatal_rate": 0.014510451835356656,
+        "ksi_rate": 0.24405574312190217,
+        "enough_data": true
+      },
+      {
+        "hour": 20,
+        "hour_label": "20:00",
+        "time_band": "6 Evening (19-24)",
+        "n_collisions": 20488,
+        "n_fatal": 376,
+        "n_ksi": 5328,
+        "fatal_rate": 0.018352206169465052,
+        "ksi_rate": 0.26005466614603673,
+        "enough_data": true
+      },
+      {
+        "hour": 21,
+        "hour_label": "21:00",
+        "time_band": "6 Evening (19-24)",
+        "n_collisions": 16901,
+        "n_fatal": 389,
+        "n_ksi": 4639,
+        "fatal_rate": 0.023016389562747767,
+        "ksi_rate": 0.2744807999526655,
+        "enough_data": true
+      },
+      {
+        "hour": 22,
+        "hour_label": "22:00",
+        "time_band": "6 Evening (19-24)",
+        "n_collisions": 14649,
+        "n_fatal": 348,
+        "n_ksi": 4184,
+        "fatal_rate": 0.02375588777390948,
+        "ksi_rate": 0.28561676564953237,
+        "enough_data": true
+      },
+      {
+        "hour": 23,
+        "hour_label": "23:00",
+        "time_band": "6 Evening (19-24)",
+        "n_collisions": 11304,
+        "n_fatal": 289,
+        "n_ksi": 3266,
+        "fatal_rate": 0.02556617126680821,
+        "ksi_rate": 0.2889242745930644,
+        "enough_data": true
+      }
+    ],
+    "time_band": [
+      {
+        "time_band": "1 Late night (00-05)",
+        "n_collisions": 24387,
+        "n_fatal": 849,
+        "n_ksi": 7483,
+        "fatal_rate": 0.0348136302128183,
+        "ksi_rate": 0.30684381022676016,
+        "enough_data": true
+      },
+      {
+        "time_band": "2 Early morning (05-07)",
+        "n_collisions": 14359,
+        "n_fatal": 357,
+        "n_ksi": 3940,
+        "fatal_rate": 0.024862455602757853,
+        "ksi_rate": 0.27439236715648724,
+        "enough_data": true
+      },
+      {
+        "time_band": "3 Morning peak (07-10)",
+        "n_collisions": 75985,
+        "n_fatal": 773,
+        "n_ksi": 16075,
+        "fatal_rate": 0.01017306047246167,
+        "ksi_rate": 0.21155491215371455,
+        "enough_data": true
+      },
+      {
+        "time_band": "4 Daytime (10-16)",
+        "n_collisions": 184220,
+        "n_fatal": 2397,
+        "n_ksi": 43671,
+        "fatal_rate": 0.013011616545434807,
+        "ksi_rate": 0.2370589512539355,
+        "enough_data": true
+      },
+      {
+        "time_band": "5 Evening peak (16-19)",
+        "n_collisions": 123613,
+        "n_fatal": 1370,
+        "n_ksi": 28968,
+        "fatal_rate": 0.011082976709569382,
+        "ksi_rate": 0.23434428417723055,
+        "enough_data": true
+      },
+      {
+        "time_band": "6 Evening (19-24)",
+        "n_collisions": 91184,
+        "n_fatal": 1806,
+        "n_ksi": 24212,
+        "fatal_rate": 0.01980610633444464,
+        "ksi_rate": 0.26552904018248813,
+        "enough_data": true
+      }
+    ],
+    "weekday": [
+      {
+        "iso_weekday": 1,
+        "weekday_name": "Monday",
+        "is_weekend": false,
+        "n_collisions": 70671,
+        "n_fatal": 1000,
+        "n_ksi": 16690,
+        "fatal_rate": 0.01415007570290501,
+        "ksi_rate": 0.23616476348148463,
+        "enough_data": true
+      },
+      {
+        "iso_weekday": 2,
+        "weekday_name": "Tuesday",
+        "is_weekend": false,
+        "n_collisions": 74820,
+        "n_fatal": 934,
+        "n_ksi": 17120,
+        "fatal_rate": 0.012483293237102379,
+        "ksi_rate": 0.22881582464581662,
+        "enough_data": true
+      },
+      {
+        "iso_weekday": 3,
+        "weekday_name": "Wednesday",
+        "is_weekend": false,
+        "n_collisions": 76663,
+        "n_fatal": 987,
+        "n_ksi": 17833,
+        "fatal_rate": 0.012874528781811305,
+        "ksi_rate": 0.23261547291392198,
+        "enough_data": true
+      },
+      {
+        "iso_weekday": 4,
+        "weekday_name": "Thursday",
+        "is_weekend": false,
+        "n_collisions": 77939,
+        "n_fatal": 1040,
+        "n_ksi": 18164,
+        "fatal_rate": 0.013343768844865857,
+        "ksi_rate": 0.23305405509436866,
+        "enough_data": true
+      },
+      {
+        "iso_weekday": 5,
+        "weekday_name": "Friday",
+        "is_weekend": false,
+        "n_collisions": 85307,
+        "n_fatal": 1231,
+        "n_ksi": 20276,
+        "fatal_rate": 0.014430234330125313,
+        "ksi_rate": 0.23768272240261643,
+        "enough_data": true
+      },
+      {
+        "iso_weekday": 6,
+        "weekday_name": "Saturday",
+        "is_weekend": true,
+        "n_collisions": 70572,
+        "n_fatal": 1233,
+        "n_ksi": 18583,
+        "fatal_rate": 0.017471518449243325,
+        "ksi_rate": 0.26331973020461374,
+        "enough_data": true
+      },
+      {
+        "iso_weekday": 7,
+        "weekday_name": "Sunday",
+        "is_weekend": true,
+        "n_collisions": 57776,
+        "n_fatal": 1127,
+        "n_ksi": 15683,
+        "fatal_rate": 0.01950636942675159,
+        "ksi_rate": 0.2714448906120188,
+        "enough_data": true
+      }
+    ],
+    "weather_condition": [
+      {
+        "weather_condition": "Fog or mist",
+        "is_fog_or_mist": true,
+        "n_collisions": 2127,
+        "n_fatal": 60,
+        "n_ksi": 596,
+        "fatal_rate": 0.028208744710860368,
+        "ksi_rate": 0.28020686412787965,
+        "enough_data": true
+      },
+      {
+        "weather_condition": "Fine + high winds",
+        "is_fog_or_mist": false,
+        "n_collisions": 4472,
+        "n_fatal": 117,
+        "n_ksi": 1330,
+        "fatal_rate": 0.02616279069767442,
+        "ksi_rate": 0.2974060822898032,
+        "enough_data": true
+      },
+      {
+        "weather_condition": "Raining + high winds",
+        "is_fog_or_mist": false,
+        "n_collisions": 5172,
+        "n_fatal": 122,
+        "n_ksi": 1385,
+        "fatal_rate": 0.023588553750966745,
+        "ksi_rate": 0.26778808971384377,
+        "enough_data": true
+      },
+      {
+        "weather_condition": "Fine no high winds",
+        "is_fog_or_mist": false,
+        "n_collisions": 413589,
+        "n_fatal": 6289,
+        "n_ksi": 102313,
+        "fatal_rate": 0.015205916985219626,
+        "ksi_rate": 0.24737843608026325,
+        "enough_data": true
+      },
+      {
+        "weather_condition": "Raining no high winds",
+        "is_fog_or_mist": false,
+        "n_collisions": 55828,
+        "n_fatal": 779,
+        "n_ksi": 13401,
+        "fatal_rate": 0.01395357168445941,
+        "ksi_rate": 0.2400408397220033,
+        "enough_data": true
+      },
+      {
+        "weather_condition": "Snowing no high winds",
+        "is_fog_or_mist": false,
+        "n_collisions": 1791,
+        "n_fatal": 19,
+        "n_ksi": 406,
+        "fatal_rate": 0.01060859854829704,
+        "ksi_rate": 0.2266890005583473,
+        "enough_data": false
+      },
+      {
+        "weather_condition": "Other",
+        "is_fog_or_mist": false,
+        "n_collisions": 15954,
+        "n_fatal": 120,
+        "n_ksi": 3163,
+        "fatal_rate": 0.00752162467092892,
+        "ksi_rate": 0.19825749028456813,
+        "enough_data": true
+      },
+      {
+        "weather_condition": "Unknown",
+        "is_fog_or_mist": false,
+        "n_collisions": 14577,
+        "n_fatal": 46,
+        "n_ksi": 1709,
+        "fatal_rate": 0.003155656170679838,
+        "ksi_rate": 0.11723948686286616,
+        "enough_data": true
+      },
+      {
+        "weather_condition": "Snowing + high winds",
+        "is_fog_or_mist": false,
+        "n_collisions": 238,
+        "n_fatal": 0,
+        "n_ksi": 46,
+        "fatal_rate": 0.0,
+        "ksi_rate": 0.19327731092436976,
+        "enough_data": false
+      }
+    ],
+    "road_type": [
+      {
+        "road_type": "Dual carriageway",
+        "n_collisions": 76111,
+        "n_fatal": 1545,
+        "n_ksi": 17424,
+        "fatal_rate": 0.020299299707006873,
+        "ksi_rate": 0.2289288013559144,
+        "enough_data": true
+      },
+      {
+        "road_type": "Single carriageway",
+        "n_collisions": 373025,
+        "n_fatal": 5698,
+        "n_ksi": 96753,
+        "fatal_rate": 0.0152751156088734,
+        "ksi_rate": 0.2593740365927217,
+        "enough_data": true
+      },
+      {
+        "road_type": "Slip road",
+        "n_collisions": 8829,
+        "n_fatal": 92,
+        "n_ksi": 1584,
+        "fatal_rate": 0.010420206138860574,
+        "ksi_rate": 0.17940876656472987,
+        "enough_data": true
+      },
+      {
+        "road_type": "Roundabout",
+        "n_collisions": 31175,
+        "n_fatal": 158,
+        "n_ksi": 5364,
+        "fatal_rate": 0.005068163592622294,
+        "ksi_rate": 0.1720609462710505,
+        "enough_data": true
+      },
+      {
+        "road_type": "One way street",
+        "n_collisions": 11550,
+        "n_fatal": 41,
+        "n_ksi": 2050,
+        "fatal_rate": 0.0035497835497835498,
+        "ksi_rate": 0.1774891774891775,
+        "enough_data": true
+      },
+      {
+        "road_type": "Unknown",
+        "n_collisions": 13058,
+        "n_fatal": 18,
+        "n_ksi": 1174,
+        "fatal_rate": 0.0013784653086230663,
+        "ksi_rate": 0.08990657068463777,
+        "enough_data": true
+      }
+    ],
+    "road_surface": [
+      {
+        "road_surface": "Flood over 3cm. deep",
+        "n_collisions": 788,
+        "n_fatal": 22,
+        "n_ksi": 215,
+        "fatal_rate": 0.027918781725888325,
+        "ksi_rate": 0.27284263959390864,
+        "enough_data": false
+      },
+      {
+        "road_surface": "Wet or damp",
+        "n_collisions": 120558,
+        "n_fatal": 2105,
+        "n_ksi": 30568,
+        "fatal_rate": 0.01746047545579721,
+        "ksi_rate": 0.2535543058113107,
+        "enough_data": true
+      },
+      {
+        "road_surface": "Dry",
+        "n_collisions": 374231,
+        "n_fatal": 5319,
+        "n_ksi": 90888,
+        "fatal_rate": 0.014213146425603437,
+        "ksi_rate": 0.24286603728713013,
+        "enough_data": true
+      },
+      {
+        "road_surface": "Frost or ice",
+        "n_collisions": 6668,
+        "n_fatal": 79,
+        "n_ksi": 1510,
+        "fatal_rate": 0.011847630473905219,
+        "ksi_rate": 0.22645470905818837,
+        "enough_data": true
+      },
+      {
+        "road_surface": "Snow",
+        "n_collisions": 1255,
+        "n_fatal": 14,
+        "n_ksi": 288,
+        "fatal_rate": 0.011155378486055778,
+        "ksi_rate": 0.2294820717131474,
+        "enough_data": false
+      },
+      {
+        "road_surface": "Unknown",
+        "n_collisions": 10248,
+        "n_fatal": 13,
+        "n_ksi": 880,
+        "fatal_rate": 0.0012685402029664324,
+        "ksi_rate": 0.0858704137392662,
+        "enough_data": true
+      }
+    ],
+    "light_condition": [
+      {
+        "light_condition": "Unknown",
+        "is_dark": false,
+        "n_collisions": 34,
+        "n_fatal": 2,
+        "n_ksi": 10,
+        "fatal_rate": 0.058823529411764705,
+        "ksi_rate": 0.29411764705882354,
+        "enough_data": false
+      },
+      {
+        "light_condition": "Darkness - no lighting",
+        "is_dark": true,
+        "n_collisions": 27435,
+        "n_fatal": 1321,
+        "n_ksi": 9588,
+        "fatal_rate": 0.048150173136504465,
+        "ksi_rate": 0.3494805904866047,
+        "enough_data": true
+      },
+      {
+        "light_condition": "Darkness - lights unlit",
+        "is_dark": true,
+        "n_collisions": 3706,
+        "n_fatal": 96,
+        "n_ksi": 1080,
+        "fatal_rate": 0.025903939557474366,
+        "ksi_rate": 0.2914193200215866,
+        "enough_data": true
+      },
+      {
+        "light_condition": "Darkness - lighting unknown",
+        "is_dark": true,
+        "n_collisions": 8595,
+        "n_fatal": 137,
+        "n_ksi": 1707,
+        "fatal_rate": 0.015939499709133217,
+        "ksi_rate": 0.19860383944153578,
+        "enough_data": true
+      },
+      {
+        "light_condition": "Darkness - lights lit",
+        "is_dark": true,
+        "n_collisions": 105824,
+        "n_fatal": 1557,
+        "n_ksi": 26574,
+        "fatal_rate": 0.014713108557605081,
+        "ksi_rate": 0.2511150589658301,
+        "enough_data": true
+      },
+      {
+        "light_condition": "Daylight",
+        "is_dark": false,
+        "n_collisions": 368154,
+        "n_fatal": 4439,
+        "n_ksi": 85390,
+        "fatal_rate": 0.012057454217528534,
+        "ksi_rate": 0.23194098121981563,
+        "enough_data": true
+      }
+    ],
+    "speed_limit": [
+      {
+        "speed_limit": 20.0,
+        "speed_limit_band": "20-30 mph",
+        "n_collisions": 88088,
+        "n_fatal": 410,
+        "n_ksi": 17311,
+        "fatal_rate": 0.0046544364726182905,
+        "ksi_rate": 0.19651938970120789,
+        "enough_data": true
+      },
+      {
+        "speed_limit": 30.0,
+        "speed_limit_band": "20-30 mph",
+        "n_collisions": 267299,
+        "n_fatal": 2324,
+        "n_ksi": 60540,
+        "fatal_rate": 0.00869438344326017,
+        "ksi_rate": 0.22648794047115778,
+        "enough_data": true
+      },
+      {
+        "speed_limit": 40.0,
+        "speed_limit_band": "40-50 mph",
+        "n_collisions": 44745,
+        "n_fatal": 804,
+        "n_ksi": 11492,
+        "fatal_rate": 0.017968488099228963,
+        "ksi_rate": 0.2568331657168399,
+        "enough_data": true
+      },
+      {
+        "speed_limit": 50.0,
+        "speed_limit_band": "40-50 mph",
+        "n_collisions": 22665,
+        "n_fatal": 654,
+        "n_ksi": 6425,
+        "fatal_rate": 0.02885506287227002,
+        "ksi_rate": 0.28347672622986986,
+        "enough_data": true
+      },
+      {
+        "speed_limit": 60.0,
+        "speed_limit_band": "60-70 mph",
+        "n_collisions": 62693,
+        "n_fatal": 2409,
+        "n_ksi": 21625,
+        "fatal_rate": 0.038425342542229596,
+        "ksi_rate": 0.34493484121034246,
+        "enough_data": true
+      },
+      {
+        "speed_limit": 70.0,
+        "speed_limit_band": "60-70 mph",
+        "n_collisions": 28255,
+        "n_fatal": 951,
+        "n_ksi": 6955,
+        "fatal_rate": 0.0336577596885507,
+        "ksi_rate": 0.24615112369492126,
+        "enough_data": true
+      },
+      {
+        "speed_limit": NaN,
+        "speed_limit_band": "Unknown",
+        "n_collisions": 3,
+        "n_fatal": 0,
+        "n_ksi": 1,
+        "fatal_rate": 0.0,
+        "ksi_rate": 0.3333333333333333,
+        "enough_data": false
+      }
+    ],
+    "urban_rural": [
+      {
+        "urban_or_rural": "Rural",
+        "n_collisions": 168429,
+        "n_fatal": 4773,
+        "n_ksi": 49457,
+        "fatal_rate": 0.02833835028409597,
+        "ksi_rate": 0.2936370815002167,
+        "enough_data": true
+      },
+      {
+        "urban_or_rural": "Urban",
+        "n_collisions": 345314,
+        "n_fatal": 2779,
+        "n_ksi": 74891,
+        "fatal_rate": 0.008047747846887181,
+        "ksi_rate": 0.2168779719327916,
+        "enough_data": true
+      },
+      {
+        "urban_or_rural": "Unknown",
+        "n_collisions": 5,
+        "n_fatal": 0,
+        "n_ksi": 1,
+        "fatal_rate": 0.0,
+        "ksi_rate": 0.2,
+        "enough_data": false
+      }
+    ]
+  },
+  "late_night": {
+    "label": "Late night 00:00-04:59",
+    "where": "t.hour BETWEEN 0 AND 4",
+    "n": 24387,
+    "n_fatal": 849,
+    "fatal_rate": 0.0348136302128183,
+    "ksi_rate": 0.30684381022676016,
+    "overall_fatal_rate": 0.014699813916550527,
+    "rest_fatal_rate": 0.013697454435478103,
+    "ratio_vs_overall": 2.3683041438791017,
+    "ratio_vs_rest": 2.5416131425592985,
+    "test_vs_rest": {
+      "z": 26.7419986230807,
+      "p_value_z": 1.5298876080340566e-157,
+      "chi2": 715.1344903568502,
+      "p_value_chi2": 1.5298876080340372e-157
+    }
+  },
+  "late_night_incl_05": {
+    "label": "Late night 00:00-05:59 (sensitivity)",
+    "where": "t.hour BETWEEN 0 AND 5",
+    "n": 29185,
+    "n_fatal": 1016,
+    "fatal_rate": 0.03481240363200274,
+    "ksi_rate": 0.3048826451944492,
+    "overall_fatal_rate": 0.014699813916550527,
+    "rest_fatal_rate": 0.013488442163351308,
+    "ratio_vs_overall": 2.3682207019510253,
+    "ratio_vs_rest": 2.580906172144147,
+    "test_vs_rest": {
+      "z": 29.39730982897586,
+      "p_value_z": 5.94414528515429e-190,
+      "chi2": 864.2018251808006,
+      "p_value_chi2": 5.944145285155423e-190
+    }
+  },
+  "fog_mist": {
+    "label": "Fog or mist (police-recorded)",
+    "where": "w.is_fog_or_mist",
+    "n": 2127,
+    "n_fatal": 60,
+    "fatal_rate": 0.028208744710860368,
+    "ksi_rate": 0.28020686412787965,
+    "overall_fatal_rate": 0.014699813916550527,
+    "rest_fatal_rate": 0.014643652234759715,
+    "ratio_vs_overall": 1.9189865171762568,
+    "ratio_vs_rest": 1.9263462597056984,
+    "test_vs_rest": {
+      "z": 5.187587221593577,
+      "p_value_z": 2.1303615544751957e-07,
+      "chi2": 26.911061181640967,
+      "p_value_chi2": 2.130361554475201e-07
+    }
+  },
+  "dark_no_lighting": {
+    "label": "Darkness, no street lighting",
+    "where": "l.light_condition ILIKE 'Darkness - no lighting%'",
+    "n": 27435,
+    "n_fatal": 1321,
+    "fatal_rate": 0.048150173136504465,
+    "ksi_rate": 0.3494805904866047,
+    "overall_fatal_rate": 0.014699813916550527,
+    "rest_fatal_rate": 0.0128127358306276,
+    "ratio_vs_overall": 3.2755634465748007,
+    "ratio_vs_rest": 3.7579931228587538,
+    "test_vs_rest": {
+      "z": 47.31841619090262,
+      "p_value_z": 0.0,
+      "chi2": 2239.0325108154743,
+      "p_value_chi2": 0.0
+    }
+  },
+  "high_speed_roads": {
+    "label": "Speed limit 60-70 mph",
+    "where": "r.speed_limit >= 60",
+    "n": 90948,
+    "n_fatal": 3360,
+    "fatal_rate": 0.036944187887584114,
+    "ksi_rate": 0.31424550292474823,
+    "overall_fatal_rate": 0.014699813916550527,
+    "rest_fatal_rate": 0.009914853358561968,
+    "ratio_vs_overall": 2.5132418748504453,
+    "ratio_vs_rest": 3.7261456676695044,
+    "test_vs_rest": {
+      "z": 61.444660106988614,
+      "p_value_z": 0.0,
+      "chi2": 3775.4462556633575,
+      "p_value_chi2": 0.0
+    }
+  },
+  "low_speed_roads": {
+    "label": "Speed limit 20-30 mph",
+    "where": "r.speed_limit <= 30",
+    "n": 355387,
+    "n_fatal": 2734,
+    "fatal_rate": 0.007693021973229184,
+    "ksi_rate": 0.2190597855295776,
+    "overall_fatal_rate": 0.014699813916550527,
+    "rest_fatal_rate": 0.030424157463011726,
+    "ratio_vs_overall": 0.5233414529531975,
+    "ratio_vs_rest": 0.25285899807026707,
+    "test_vs_rest": {
+      "z": -62.51449740993073,
+      "p_value_z": 0.0,
+      "chi2": 3908.0623864162367,
+      "p_value_chi2": 0.0
+    }
+  },
+  "weather_api": {
+    "precipitation": {
+      "available": true,
+      "table": [
+        {
+          "bucket": "1 dry (0 mm/h)",
+          "n_collisions": 393916,
+          "n_fatal": 5628,
+          "fatal_rate": 0.014287309984869871,
+          "ksi_rate": 0.2410742391778958
+        },
+        {
+          "bucket": "2 light (<1 mm/h)",
+          "n_collisions": 92568,
+          "n_fatal": 1170,
+          "fatal_rate": 0.012639357013222711,
+          "ksi_rate": 0.2284374729928269
+        },
+        {
+          "bucket": "3 heavy (>=1 mm/h)",
+          "n_collisions": 17658,
+          "n_fatal": 257,
+          "fatal_rate": 0.014554309661343301,
+          "ksi_rate": 0.2236946426548873
+        }
+      ],
+      "test_first_vs_last": {
+        "z": -0.29237310374670006,
+        "p_value_z": 0.7700013703518934,
+        "chi2": 0.08548203179447984,
+        "p_value_chi2": 0.7700013703518919
+      }
+    },
+    "visibility": {
+      "available": false
+    },
+    "wind": {
+      "available": true,
+      "table": [
+        {
+          "bucket": "1 <20 km/h",
+          "n_collisions": 359805,
+          "n_fatal": 5166,
+          "fatal_rate": 0.01435777712927836,
+          "ksi_rate": 0.23964369589082976
+        },
+        {
+          "bucket": "2 20-40 km/h",
+          "n_collisions": 139538,
+          "n_fatal": 1816,
+          "fatal_rate": 0.01301437601226906,
+          "ksi_rate": 0.23415127062162278
+        },
+        {
+          "bucket": "3 >=40 km/h",
+          "n_collisions": 4799,
+          "n_fatal": 73,
+          "fatal_rate": 0.01521150239633257,
+          "ksi_rate": 0.24192540112523442
+        }
+      ],
+      "test_first_vs_last": {
+        "z": -0.49368022780501697,
+        "p_value_z": 0.6215320311576211,
+        "chi2": 0.2437201673256131,
+        "p_value_chi2": 0.6215320311576211
+      }
+    },
+    "temperature": {
+      "available": true,
+      "table": [
+        {
+          "bucket": "1 freezing (<=0 C)",
+          "n_collisions": 11407,
+          "n_fatal": 161,
+          "fatal_rate": 0.014114140440080651,
+          "ksi_rate": 0.21819935127553255
+        },
+        {
+          "bucket": "2 cold (0-10 C)",
+          "n_collisions": 180598,
+          "n_fatal": 2718,
+          "fatal_rate": 0.015050000553715987,
+          "ksi_rate": 0.23468144719210624
+        },
+        {
+          "bucket": "3 mild/warm (>=10 C)",
+          "n_collisions": 312137,
+          "n_fatal": 4176,
+          "fatal_rate": 0.013378740745249681,
+          "ksi_rate": 0.240878204121908
+        }
+      ],
+      "test_first_vs_last": {
+        "z": 0.6708378415659915,
+        "p_value_z": 0.5023238376887873,
+        "chi2": 0.4500234096769183,
+        "p_value_chi2": 0.5023238376887873
+      }
+    }
+  },
+  "top_hotspots": [
+    {
+      "cell_lat": 51.5,
+      "cell_lon": -0.15000000000000002,
+      "n_collisions": 5588,
+      "n_fatal": 15,
+      "n_ksi": 1127,
+      "fatal_rate": 0.002684323550465283,
+      "ksi_rate": 0.20168217609162492,
+      "top_police_force": "Metropolitan Police"
+    },
+    {
+      "cell_lat": 51.5,
+      "cell_lon": -0.1,
+      "n_collisions": 5249,
+      "n_fatal": 21,
+      "n_ksi": 1159,
+      "fatal_rate": 0.0040007620499142695,
+      "ksi_rate": 0.2208039626595542,
+      "top_police_force": "Metropolitan Police"
+    },
+    {
+      "cell_lat": 51.5,
+      "cell_lon": -0.2,
+      "n_collisions": 4421,
+      "n_fatal": 19,
+      "n_ksi": 867,
+      "fatal_rate": 0.004297670210359647,
+      "ksi_rate": 0.1961094774937797,
+      "top_police_force": "Metropolitan Police"
+    },
+    {
+      "cell_lat": 51.5,
+      "cell_lon": -0.05,
+      "n_collisions": 4291,
+      "n_fatal": 17,
+      "n_ksi": 698,
+      "fatal_rate": 0.003961780470752739,
+      "ksi_rate": 0.16266604521090655,
+      "top_police_force": "Metropolitan Police"
+    },
+    {
+      "cell_lat": 51.550000000000004,
+      "cell_lon": -0.1,
+      "n_collisions": 4094,
+      "n_fatal": 9,
+      "n_ksi": 676,
+      "fatal_rate": 0.0021983390327308255,
+      "ksi_rate": 0.16511968734733756,
+      "top_police_force": "Metropolitan Police"
+    },
+    {
+      "cell_lat": 51.45,
+      "cell_lon": -0.15000000000000002,
+      "n_collisions": 3776,
+      "n_fatal": 15,
+      "n_ksi": 668,
+      "fatal_rate": 0.003972457627118644,
+      "ksi_rate": 0.17690677966101695,
+      "top_police_force": "Metropolitan Police"
+    },
+    {
+      "cell_lat": 51.550000000000004,
+      "cell_lon": -0.05,
+      "n_collisions": 3409,
+      "n_fatal": 11,
+      "n_ksi": 546,
+      "fatal_rate": 0.0032267527134056907,
+      "ksi_rate": 0.1601642710472279,
+      "top_police_force": "Metropolitan Police"
+    },
+    {
+      "cell_lat": 51.6,
+      "cell_lon": -0.1,
+      "n_collisions": 2916,
+      "n_fatal": 13,
+      "n_ksi": 347,
+      "fatal_rate": 0.004458161865569273,
+      "ksi_rate": 0.11899862825788751,
+      "top_police_force": "Metropolitan Police"
+    },
+    {
+      "cell_lat": 51.400000000000006,
+      "cell_lon": -0.1,
+      "n_collisions": 2773,
+      "n_fatal": 4,
+      "n_ksi": 404,
+      "fatal_rate": 0.00144248106743599,
+      "ksi_rate": 0.14569058781103497,
+      "top_police_force": "Metropolitan Police"
+    },
+    {
+      "cell_lat": 51.45,
+      "cell_lon": -0.1,
+      "n_collisions": 2707,
+      "n_fatal": 11,
+      "n_ksi": 520,
+      "fatal_rate": 0.004063538973032878,
+      "ksi_rate": 0.19209456963428148,
+      "top_police_force": "Metropolitan Police"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+run_id,run_ts,rule_id,dataset,rule_name,description,total_records,passed,failed,pass_rate
+20261212T095859Z,2026-12-12 09:59:10.775264+00:00,C01,collisions,collision_index_not_null,collision_index is present,513801,513801,0,1.0
+20261212T095859Z,2026-12-12 09:59:10.775264+00:00,C02,collisions,collision_index_unique,collision_index appears exactly once,513801,513801,0,1.0
+20261212T095859Z,2026-12-12 09:59:10.775264+00:00,C03,collisions,latitude_valid_gb,latitude present and within GB range 49.0 to 61.0,513801,513748,53,0.999897
+20261212T095859Z,2026-12-12 09:59:10.775264+00:00,C04,collisions,longitude_valid_gb,longitude present and within GB range -8.0 to 2.0,513801,513748,53,0.999897
+20261212T095859Z,2026-12-12 09:59:10.775264+00:00,C05,collisions,date_valid_in_period,date parses and year is within the configured period,513801,513801,0,1.0
+20261212T095859Z,2026-12-12 09:59:10.775264+00:00,C06,collisions,severity_in_1_2_3,"collision severity is 1 (Fatal), 2 (Serious) or 3 (Slight)",513801,513801,0,1.0
+20261212T095859Z,2026-12-12 09:59:10.775264+00:00,C07,collisions,vehicles_and_casualties_ge_1,number_of_vehicles >= 1 and number_of_casualties >= 1,513801,513801,0,1.0
+20261212T095859Z,2026-12-12 09:59:10.775264+00:00,V01,vehicles,collision_index_not_null,collision_index is present,937265,937265,0,1.0
+20261212T095859Z,2026-12-12 09:59:10.775264+00:00,V02,vehicles,collision_index_exists,collision_index exists in the collisions file,937265,937265,0,1.0
+20261212T095859Z,2026-12-12 09:59:10.775264+00:00,V03,vehicles,vehicle_reference_valid,vehicle_reference is a whole number >= 1,937265,937265,0,1.0
+20261212T095859Z,2026-12-12 09:59:10.775264+00:00,V04,vehicles,age_of_driver_plausible,"age_of_driver between 1 and 110, or -1 (unknown)",937265,937265,0,1.0
+20261212T095859Z,2026-12-12 09:59:10.775264+00:00,K01,casualties,collision_index_not_null,collision_index is present,652821,652821,0,1.0
+20261212T095859Z,2026-12-12 09:59:10.775264+00:00,K02,casualties,collision_index_exists,collision_index exists in the collisions file,652821,652821,0,1.0
+20261212T095859Z,2026-12-12 09:59:10.775264+00:00,K03,casualties,casualty_severity_in_1_2_3,"casualty severity is 1, 2 or 3",652821,652821,0,1.0
+20261212T095859Z,2026-12-12 09:59:10.775264+00:00,K04,casualties,age_of_casualty_plausible,"age_of_casualty between 0 and 110, or -1 (unknown)",652821,652821,0,1.0

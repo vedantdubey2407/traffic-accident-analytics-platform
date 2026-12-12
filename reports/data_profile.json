@@ -1,0 +1,687 @@
+[
+  {
+    "dataset": "collisions",
+    "rows": 513801,
+    "n_columns": 44,
+    "columns": {
+      "collision_index": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 513801,
+        "example": "202417H105824"
+      },
+      "collision_year": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 5,
+        "example": "2024"
+      },
+      "collision_ref_no": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 510837,
+        "example": "17H105824"
+      },
+      "location_easting_osgr": {
+        "blank": 53,
+        "minus_one": 0,
+        "distinct": 245277,
+        "example": "448628"
+      },
+      "location_northing_osgr": {
+        "blank": 53,
+        "minus_one": 0,
+        "distinct": 263602,
+        "example": "533968"
+      },
+      "longitude": {
+        "blank": 53,
+        "minus_one": 0,
+        "distinct": 437863,
+        "example": "-1.247"
+      },
+      "latitude": {
+        "blank": 53,
+        "minus_one": 0,
+        "distinct": 412451,
+        "example": "54.6984"
+      },
+      "police_force": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 44,
+        "example": "17"
+      },
+      "collision_severity": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 3,
+        "example": "2"
+      },
+      "number_of_vehicles": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 19,
+        "example": "2"
+      },
+      "number_of_casualties": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 26,
+        "example": "1"
+      },
+      "date": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 1826,
+        "example": "03/10/2024"
+      },
+      "day_of_week": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 7,
+        "example": "5"
+      },
+      "time": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 1440,
+        "example": "16:06"
+      },
+      "local_authority_district": {
+        "blank": 0,
+        "minus_one": 513607,
+        "distinct": 15,
+        "example": "-1"
+      },
+      "local_authority_ons_district": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 370,
+        "example": "E06000001"
+      },
+      "local_authority_highway": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 211,
+        "example": "E06000001"
+      },
+      "local_authority_highway_current": {
+        "blank": 0,
+        "minus_one": 53,
+        "distinct": 208,
+        "example": "E06000001"
+      },
+      "first_road_class": {
+        "blank": 0,
+        "minus_one": 6,
+        "distinct": 7,
+        "example": "6"
+      },
+      "first_road_number": {
+        "blank": 0,
+        "minus_one": 6,
+        "distinct": 3616,
+        "example": "0"
+      },
+      "road_type": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 6,
+        "example": "6"
+      },
+      "speed_limit": {
+        "blank": 0,
+        "minus_one": 3,
+        "distinct": 7,
+        "example": "30"
+      },
+      "junction_detail_historic": {
+        "blank": 0,
+        "minus_one": 147476,
+        "distinct": 11,
+        "example": "-1"
+      },
+      "junction_detail": {
+        "blank": 0,
+        "minus_one": 19982,
+        "distinct": 8,
+        "example": "0"
+      },
+      "junction_control": {
+        "blank": 0,
+        "minus_one": 217897,
+        "distinct": 6,
+        "example": "-1"
+      },
+      "second_road_class": {
+        "blank": 0,
+        "minus_one": 11566,
+        "distinct": 9,
+        "example": "-1"
+      },
+      "second_road_number": {
+        "blank": 0,
+        "minus_one": 178098,
+        "distinct": 3356,
+        "example": "-1"
+      },
+      "pedestrian_crossing_human_control_historic": {
+        "blank": 0,
+        "minus_one": 150889,
+        "distinct": 5,
+        "example": "-1"
+      },
+      "pedestrian_crossing_physical_facilities_historic": {
+        "blank": 0,
+        "minus_one": 150860,
+        "distinct": 8,
+        "example": "-1"
+      },
+      "pedestrian_crossing": {
+        "blank": 0,
+        "minus_one": 11238,
+        "distinct": 10,
+        "example": "0"
+      },
+      "light_conditions": {
+        "blank": 0,
+        "minus_one": 34,
+        "distinct": 6,
+        "example": "1"
+      },
+      "weather_conditions": {
+        "blank": 0,
+        "minus_one": 12,
+        "distinct": 10,
+        "example": "1"
+      },
+      "road_surface_conditions": {
+        "blank": 0,
+        "minus_one": 3527,
+        "distinct": 7,
+        "example": "1"
+      },
+      "special_conditions_at_site": {
+        "blank": 0,
+        "minus_one": 151370,
+        "distinct": 10,
+        "example": "-1"
+      },
+      "carriageway_hazards_historic": {
+        "blank": 0,
+        "minus_one": 151367,
+        "distinct": 8,
+        "example": "-1"
+      },
+      "carriageway_hazards": {
+        "blank": 0,
+        "minus_one": 9891,
+        "distinct": 14,
+        "example": "0"
+      },
+      "urban_or_rural_area": {
+        "blank": 0,
+        "minus_one": 8,
+        "distinct": 4,
+        "example": "1"
+      },
+      "did_police_officer_attend_scene_of_accident": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 3,
+        "example": "1"
+      },
+      "trunk_road_flag": {
+        "blank": 0,
+        "minus_one": 36318,
+        "distinct": 3,
+        "example": "2"
+      },
+      "lsoa_of_accident_location": {
+        "blank": 0,
+        "minus_one": 20587,
+        "distinct": 35630,
+        "example": "E01012005"
+      },
+      "enhanced_severity_collision": {
+        "blank": 0,
+        "minus_one": 204752,
+        "distinct": 6,
+        "example": "7"
+      },
+      "collision_injury_based": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 2,
+        "example": "1"
+      },
+      "collision_adjusted_severity_serious": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 25538,
+        "example": "1"
+      },
+      "collision_adjusted_severity_slight": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 25539,
+        "example": "0"
+      }
+    },
+    "column_mapping": {
+      "collision_index": "collision_index",
+      "collision_year": "collision_year",
+      "longitude": "longitude",
+      "latitude": "latitude",
+      "police_force": "police_force",
+      "collision_severity": "collision_severity",
+      "number_of_vehicles": "number_of_vehicles",
+      "number_of_casualties": "number_of_casualties",
+      "date": "date",
+      "day_of_week": "day_of_week",
+      "time": "time",
+      "local_authority_district": "local_authority_district",
+      "local_authority_ons_district": "local_authority_ons_district",
+      "first_road_class": "first_road_class",
+      "road_type": "road_type",
+      "speed_limit": "speed_limit",
+      "junction_detail": "junction_detail",
+      "light_conditions": "light_conditions",
+      "weather_conditions": "weather_conditions",
+      "road_surface_conditions": "road_surface_conditions",
+      "urban_or_rural_area": "urban_or_rural_area"
+    },
+    "date_min": "2021-01-01",
+    "date_max": "2025-12-31",
+    "rows_by_year": {
+      "2021": 101087,
+      "2022": 106004,
+      "2023": 104258,
+      "2024": 100927,
+      "2025": 101525
+    },
+    "unparseable_dates": 0,
+    "severity_distribution": {
+      "1": 7553,
+      "2": 116813,
+      "3": 389435
+    },
+    "distinct_collision_index": 513801
+  },
+  {
+    "dataset": "vehicles",
+    "rows": 937265,
+    "n_columns": 32,
+    "columns": {
+      "collision_index": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 513801,
+        "example": "2021351118323"
+      },
+      "collision_year": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 5,
+        "example": "2021"
+      },
+      "collision_ref_no": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 510837,
+        "example": "351118323"
+      },
+      "vehicle_reference": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 45,
+        "example": "1"
+      },
+      "vehicle_type": {
+        "blank": 0,
+        "minus_one": 661,
+        "distinct": 23,
+        "example": "9"
+      },
+      "towing_and_articulation": {
+        "blank": 0,
+        "minus_one": 8676,
+        "distinct": 8,
+        "example": "0"
+      },
+      "vehicle_manoeuvre_historic": {
+        "blank": 0,
+        "minus_one": 278182,
+        "distinct": 20,
+        "example": "5"
+      },
+      "vehicle_manoeuvre": {
+        "blank": 0,
+        "minus_one": 16854,
+        "distinct": 19,
+        "example": "5"
+      },
+      "vehicle_direction_from": {
+        "blank": 0,
+        "minus_one": 23872,
+        "distinct": 11,
+        "example": "3"
+      },
+      "vehicle_direction_to": {
+        "blank": 0,
+        "minus_one": 24022,
+        "distinct": 11,
+        "example": "7"
+      },
+      "vehicle_location_restricted_lane_historic": {
+        "blank": 0,
+        "minus_one": 273935,
+        "distinct": 12,
+        "example": "0"
+      },
+      "vehicle_location_restricted_lane": {
+        "blank": 0,
+        "minus_one": 14728,
+        "distinct": 9,
+        "example": "0"
+      },
+      "junction_location": {
+        "blank": 0,
+        "minus_one": 6368,
+        "distinct": 11,
+        "example": "1"
+      },
+      "skidding_and_overturning": {
+        "blank": 0,
+        "minus_one": 14866,
+        "distinct": 8,
+        "example": "0"
+      },
+      "hit_object_in_carriageway": {
+        "blank": 0,
+        "minus_one": 12499,
+        "distinct": 14,
+        "example": "0"
+      },
+      "vehicle_leaving_carriageway": {
+        "blank": 0,
+        "minus_one": 14851,
+        "distinct": 11,
+        "example": "0"
+      },
+      "hit_object_off_carriageway": {
+        "blank": 0,
+        "minus_one": 4881,
+        "distinct": 14,
+        "example": "0"
+      },
+      "first_point_of_impact": {
+        "blank": 0,
+        "minus_one": 14595,
+        "distinct": 7,
+        "example": "4"
+      },
+      "vehicle_left_hand_drive": {
+        "blank": 0,
+        "minus_one": 259,
+        "distinct": 4,
+        "example": "1"
+      },
+      "journey_purpose_of_driver_historic": {
+        "blank": 0,
+        "minus_one": 270786,
+        "distinct": 7,
+        "example": "5"
+      },
+      "journey_purpose_of_driver": {
+        "blank": 0,
+        "minus_one": 6038,
+        "distinct": 7,
+        "example": "6"
+      },
+      "sex_of_driver": {
+        "blank": 0,
+        "minus_one": 7845,
+        "distinct": 4,
+        "example": "2"
+      },
+      "age_of_driver": {
+        "blank": 0,
+        "minus_one": 142240,
+        "distinct": 103,
+        "example": "38"
+      },
+      "age_band_of_driver": {
+        "blank": 0,
+        "minus_one": 142240,
+        "distinct": 12,
+        "example": "7"
+      },
+      "engine_capacity_cc": {
+        "blank": 0,
+        "minus_one": 234989,
+        "distinct": 1523,
+        "example": "2967"
+      },
+      "propulsion_code": {
+        "blank": 0,
+        "minus_one": 218032,
+        "distinct": 13,
+        "example": "2"
+      },
+      "age_of_vehicle": {
+        "blank": 0,
+        "minus_one": 218244,
+        "distinct": 108,
+        "example": "6"
+      },
+      "generic_make_model": {
+        "blank": 0,
+        "minus_one": 227368,
+        "distinct": 957,
+        "example": "AUDI A7"
+      },
+      "driver_imd_decile": {
+        "blank": 0,
+        "minus_one": 199518,
+        "distinct": 11,
+        "example": "1"
+      },
+      "lsoa_of_driver": {
+        "blank": 0,
+        "minus_one": 228064,
+        "distinct": 36673,
+        "example": "E01015600"
+      },
+      "escooter_flag": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 2,
+        "example": "0"
+      },
+      "driver_distance_banding": {
+        "blank": 0,
+        "minus_one": 651858,
+        "distinct": 6,
+        "example": "-1"
+      }
+    },
+    "column_mapping": {
+      "collision_index": "collision_index",
+      "vehicle_reference": "vehicle_reference",
+      "vehicle_type": "vehicle_type",
+      "sex_of_driver": "sex_of_driver",
+      "age_of_driver": "age_of_driver",
+      "age_band_of_driver": "age_band_of_driver"
+    },
+    "distinct_collision_index": 513801
+  },
+  {
+    "dataset": "casualties",
+    "rows": 652821,
+    "n_columns": 24,
+    "columns": {
+      "collision_index": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 513801,
+        "example": "2022522205219"
+      },
+      "collision_year": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 5,
+        "example": "2022"
+      },
+      "collision_ref_no": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 510837,
+        "example": "522205219"
+      },
+      "vehicle_reference": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 38,
+        "example": "2"
+      },
+      "casualty_reference": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 145,
+        "example": "1"
+      },
+      "casualty_class": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 3,
+        "example": "1"
+      },
+      "sex_of_casualty": {
+        "blank": 0,
+        "minus_one": 6304,
+        "distinct": 4,
+        "example": "1"
+      },
+      "age_of_casualty": {
+        "blank": 0,
+        "minus_one": 14106,
+        "distinct": 104,
+        "example": "20"
+      },
+      "age_band_of_casualty": {
+        "blank": 0,
+        "minus_one": 14106,
+        "distinct": 12,
+        "example": "4"
+      },
+      "casualty_severity": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 3,
+        "example": "2"
+      },
+      "pedestrian_location": {
+        "blank": 0,
+        "minus_one": 55,
+        "distinct": 12,
+        "example": "0"
+      },
+      "pedestrian_movement": {
+        "blank": 0,
+        "minus_one": 52,
+        "distinct": 11,
+        "example": "0"
+      },
+      "car_passenger": {
+        "blank": 0,
+        "minus_one": 2926,
+        "distinct": 5,
+        "example": "0"
+      },
+      "bus_or_coach_passenger": {
+        "blank": 0,
+        "minus_one": 515,
+        "distinct": 7,
+        "example": "0"
+      },
+      "pedestrian_road_maintenance_worker": {
+        "blank": 0,
+        "minus_one": 29440,
+        "distinct": 4,
+        "example": "0"
+      },
+      "casualty_type": {
+        "blank": 0,
+        "minus_one": 61,
+        "distinct": 24,
+        "example": "-1"
+      },
+      "casualty_imd_decile": {
+        "blank": 0,
+        "minus_one": 73236,
+        "distinct": 11,
+        "example": "4"
+      },
+      "lsoa_of_casualty": {
+        "blank": 0,
+        "minus_one": 95560,
+        "distinct": 36519,
+        "example": "E01033362"
+      },
+      "enhanced_casualty_severity": {
+        "blank": 0,
+        "minus_one": 226536,
+        "distinct": 6,
+        "example": "-1"
+      },
+      "casualty_injury_based": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 2,
+        "example": "0"
+      },
+      "casualty_adjusted_severity_serious": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 24545,
+        "example": "1"
+      },
+      "casualty_adjusted_severity_slight": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 24545,
+        "example": "0"
+      },
+      "casualty_distance_banding": {
+        "blank": 0,
+        "minus_one": 428604,
+        "distinct": 6,
+        "example": "-1"
+      },
+      "escooter_flag": {
+        "blank": 0,
+        "minus_one": 0,
+        "distinct": 2,
+        "example": "0"
+      }
+    },
+    "column_mapping": {
+      "collision_index": "collision_index",
+      "vehicle_reference": "vehicle_reference",
+      "casualty_reference": "casualty_reference",
+      "casualty_class": "casualty_class",
+      "sex_of_casualty": "sex_of_casualty",
+      "age_of_casualty": "age_of_casualty",
+      "casualty_severity": "casualty_severity",
+      "casualty_type": "casualty_type"
+    },
+    "severity_distribution": {
+      "1": 8033,
+      "2": 129011,
+      "3": 515777
+    },
+    "distinct_collision_index": 513801
+  }
+]

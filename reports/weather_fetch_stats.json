@@ -1,0 +1,17 @@
+{
+  "grid_deg": 0.5,
+  "grid_cells": 3,
+  "api_calls": 3,
+  "cache_hits": 0,
+  "failed_cells": [],
+  "weather_rows": 131472,
+  "variables_returned": [
+    "precipitation",
+    "rain",
+    "snowfall",
+    "temperature_2m",
+    "visibility",
+    "weather_code",
+    "wind_speed_10m"
+  ]
+}

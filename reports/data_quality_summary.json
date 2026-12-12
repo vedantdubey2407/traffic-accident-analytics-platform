@@ -1,0 +1,19 @@
+{
+  "run_id": "20261212T095859Z",
+  "rules": 15,
+  "total_checks": 9956951,
+  "passed_checks": 9956845,
+  "failed_checks": 106,
+  "overall_pass_rate": 0.9999893541707697,
+  "records_in": {
+    "collisions": 513801,
+    "vehicles": 937265,
+    "casualties": 652821
+  },
+  "records_valid": {
+    "collisions": 513748,
+    "vehicles": 937265,
+    "casualties": 652821
+  },
+  "geo_invalid_isolated": 53
+}

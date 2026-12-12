@@ -1,0 +1,58 @@
+{
+  "collisions": {
+    "rows_in": 513801,
+    "exact_duplicates_removed": 0,
+    "column_mapping": {
+      "collision_index": "collision_index",
+      "collision_year": "collision_year",
+      "longitude": "longitude",
+      "latitude": "latitude",
+      "police_force": "police_force",
+      "collision_severity": "collision_severity",
+      "number_of_vehicles": "number_of_vehicles",
+      "number_of_casualties": "number_of_casualties",
+      "date": "date",
+      "day_of_week": "day_of_week",
+      "time": "time",
+      "local_authority_district": "local_authority_district",
+      "local_authority_ons_district": "local_authority_ons_district",
+      "first_road_class": "first_road_class",
+      "road_type": "road_type",
+      "speed_limit": "speed_limit",
+      "junction_detail": "junction_detail",
+      "light_conditions": "light_conditions",
+      "weather_conditions": "weather_conditions",
+      "road_surface_conditions": "road_surface_conditions",
+      "urban_or_rural_area": "urban_or_rural_area"
+    },
+    "rows_out": 513801
+  },
+  "vehicles": {
+    "rows_in": 937265,
+    "exact_duplicates_removed": 0,
+    "rows_out": 937265,
+    "column_mapping": {
+      "collision_index": "collision_index",
+      "vehicle_reference": "vehicle_reference",
+      "vehicle_type": "vehicle_type",
+      "sex_of_driver": "sex_of_driver",
+      "age_of_driver": "age_of_driver",
+      "age_band_of_driver": "age_band_of_driver"
+    }
+  },
+  "casualties": {
+    "rows_in": 652821,
+    "exact_duplicates_removed": 0,
+    "rows_out": 652821,
+    "column_mapping": {
+      "collision_index": "collision_index",
+      "vehicle_reference": "vehicle_reference",
+      "casualty_reference": "casualty_reference",
+      "casualty_class": "casualty_class",
+      "sex_of_casualty": "sex_of_casualty",
+      "age_of_casualty": "age_of_casualty",
+      "casualty_severity": "casualty_severity",
+      "casualty_type": "casualty_type"
+    }
+  }
+}
